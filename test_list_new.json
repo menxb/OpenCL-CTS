@@ -1,7 +1,7 @@
 {
     "basic": {
         "hostptr": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "fpmath": {
@@ -21,15 +21,15 @@
             "comment": ""
         },
         "intmath_long": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "intmath_long2": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "intmath_long4": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "hiloeo": {
@@ -73,39 +73,39 @@
             "comment": ""
         },
         "readimage": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "readimage_int16": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "readimage_fp32": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "writeimage": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "writeimage_int16": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "writeimage_fp32": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "mri_one": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "mri_multiple": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "image_r8": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "barrier": {
@@ -125,23 +125,23 @@
             "comment": ""
         },
         "imagereadwrite": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "imagereadwrite3d": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "readimage3d": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "readimage3d_int16": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "readimage3d_fp32": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "bufferreadwriterect": {
@@ -157,35 +157,35 @@
             "comment": ""
         },
         "imagearraycopy": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "imagearraycopy3d": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "imagecopy": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "imagecopy3d": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "imagerandomcopy": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "arrayimagecopy": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "arrayimagecopy3d": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "imagenpot": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "vload_global": {
@@ -221,23 +221,23 @@
             "comment": ""
         },
         "imagedim_pow2": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "imagedim_non_pow2": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "image_param": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "image_multipass_integer_coord": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "image_multipass_float_coord": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "explicit_s2v_char": {
@@ -285,7 +285,7 @@
             "comment": ""
         },
         "enqueue_map_image": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "work_item_functions": {
@@ -313,43 +313,43 @@
             "comment": ""
         },
         "async_copy_global_to_local2D": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "async_copy_local_to_global2D": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "async_copy_global_to_local3D": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "async_copy_local_to_global3D": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "async_work_group_copy_fence_import_after_export_aliased_local": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "async_work_group_copy_fence_import_after_export_aliased_global": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "async_work_group_copy_fence_import_after_export_aliased_global_and_local": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "async_work_group_copy_fence_export_after_import_aliased_local": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "async_work_group_copy_fence_export_after_import_aliased_global": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "async_work_group_copy_fence_export_after_import_aliased_global_and_local": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "prefetch": {
@@ -445,11 +445,11 @@
             "comment": ""
         },
         "simple_read_image_pitch": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "simple_write_image_pitch": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "get_linear_ids": {
@@ -457,7 +457,7 @@
             "comment": ""
         },
         "rw_image_access_qualifier": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         }
     },
@@ -691,7 +691,7 @@
             "comment": ""
         },
         "features_macro": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "unload_valid": {
@@ -733,11 +733,11 @@
             "comment": ""
         },
         "get_sampler_info": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "get_sampler_info_compatibility": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "get_command_queue_info": {
@@ -853,11 +853,11 @@
             "comment": ""
         },
         "min_max_read_image_args": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "min_max_write_image_args": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "min_max_mem_alloc_size": {
@@ -865,31 +865,31 @@
             "comment": ""
         },
         "min_max_image_2d_width": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "min_max_image_2d_height": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "min_max_image_3d_width": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "min_max_image_3d_height": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "min_max_image_3d_depth": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "min_max_image_array_size": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "min_max_image_buffer_size": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "min_max_parameter_size": {
@@ -897,7 +897,7 @@
             "comment": ""
         },
         "min_max_samplers": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "min_max_constant_buffer_size": {
@@ -949,7 +949,7 @@
             "comment": ""
         },
         "kernel_arg_changes": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "kernel_arg_multi_setup_random": {
@@ -957,7 +957,7 @@
             "comment": ""
         },
         "native_kernel": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "create_context_from_type": {
@@ -1005,7 +1005,7 @@
             "comment": ""
         },
         "context_destructor_callback": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "mem_object_destructor_callback": {
@@ -1021,23 +1021,23 @@
             "comment": ""
         },
         "get_image2d_info": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "get_image3d_info": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "get_image1d_info": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "get_image1d_array_info": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "get_image2d_array_info": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "queue_flush_on_release": {
@@ -1045,99 +1045,99 @@
             "comment": ""
         },
         "queue_hint": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "queue_properties": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "sub_group_dispatch": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "clone_kernel": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "zero_sized_enqueue": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "buffer_properties_queries": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "image_properties_queries": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "queue_properties_queries": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "pipe_properties_queries": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "consistency_svm": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "consistency_memory_model": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "consistency_device_enqueue": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "consistency_pipes": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "consistency_progvar": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "consistency_non_uniform_work_group": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "consistency_read_write_images": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "consistency_2d_image_from_buffer": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "consistency_depth_images": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "consistency_device_and_host_timer": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "consistency_il_programs": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "consistency_subgroups": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "consistency_prog_ctor_dtor": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "consistency_3d_image_writes": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "min_image_formats": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "negative_get_platform_info": {
@@ -1279,93 +1279,93 @@
             "comment": ""
         },
         "extended_versioning": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "device_uuid": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "conformance_version": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         },
         "pci_bus_info": {
-            "state": "unsupport",
+            "state": "pass",
             "comment": ""
         }
     },
     "subgroups": {
         "sub_group_info_ext": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "sub_group_info_core": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "work_item_functions_ext": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "work_item_functions_core": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "subgroup_functions_ext": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "subgroup_functions_core": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "barrier_functions_ext": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "barrier_functions_core": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "ifp_ext": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "ifp_core": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "subgroup_functions_extended_types": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "subgroup_functions_non_uniform_vote": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "subgroup_functions_non_uniform_arithmetic": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "subgroup_functions_ballot": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "subgroup_functions_clustered_reduce": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "subgroup_functions_shuffle": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "subgroup_functions_shuffle_relative": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "subgroup_functions_rotate": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         }
     },
@@ -1469,11 +1469,11 @@
             "comment": ""
         },
         "buffer_read_async_long": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "buffer_read_async_ulong": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "buffer_read_async_short": {
@@ -1505,11 +1505,11 @@
             "comment": ""
         },
         "buffer_read_array_barrier_long": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "buffer_read_array_barrier_ulong": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "buffer_read_array_barrier_short": {
@@ -1541,11 +1541,11 @@
             "comment": ""
         },
         "buffer_read_long": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "buffer_read_ulong": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "buffer_read_short": {
@@ -1561,7 +1561,7 @@
             "comment": ""
         },
         "buffer_read_half": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "buffer_read_char": {
@@ -1589,11 +1589,11 @@
             "comment": ""
         },
         "buffer_map_read_long": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "buffer_map_read_ulong": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "buffer_map_read_short": {
@@ -1629,11 +1629,11 @@
             "comment": ""
         },
         "buffer_map_write_long": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "buffer_map_write_ulong": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "buffer_map_write_short": {
@@ -1689,15 +1689,15 @@
             "comment": ""
         },
         "buffer_write_half": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "buffer_write_long": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "buffer_write_ulong": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "buffer_write_struct": {
@@ -1733,11 +1733,11 @@
             "comment": ""
         },
         "buffer_write_async_long": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "buffer_write_async_ulong": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "buffer_copy": {
@@ -1777,7 +1777,7 @@
             "comment": ""
         },
         "sub_buffers_read_write_dual_devices": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "sub_buffers_overlapping": {
@@ -1809,11 +1809,11 @@
             "comment": ""
         },
         "buffer_fill_long": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "buffer_fill_ulong": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "buffer_fill_float": {
@@ -1829,7 +1829,7 @@
             "comment": ""
         },
         "image_migrate": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         }
     },
@@ -1885,7 +1885,7 @@
             "comment": ""
         },
         "two_devices": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "max_devices": {
@@ -1951,47 +1951,47 @@
             "comment": ""
         },
         "out_of_order_event_waitlist_single_queue": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "out_of_order_event_waitlist_multi_queue": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "out_of_order_event_waitlist_multi_queue_multi_device": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "out_of_order_event_enqueue_wait_for_events_single_queue": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "out_of_order_event_enqueue_wait_for_events_multi_queue": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "out_of_order_event_enqueue_wait_for_events_multi_queue_multi_device": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "out_of_order_event_enqueue_marker_single_queue": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "out_of_order_event_enqueue_marker_multi_queue": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "out_of_order_event_enqueue_marker_multi_queue_multi_device": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "out_of_order_event_enqueue_barrier_single_queue": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "waitlists": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "userevents": {
@@ -2045,7 +2045,7 @@
             "comment": ""
         },
         "vec_align_packed_struct_arr": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         }
     },
@@ -2087,55 +2087,55 @@
             "comment": ""
         },
         "half_0": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "half_1": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "half_2": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "half_3": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "half_4": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "half_5": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "half_6": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "half_7": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "half_8": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "half_9": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "half_limits_0": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "half_limits_1": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "half_limits_2": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "float_0": {
@@ -2243,7 +2243,7 @@
             "comment": ""
         },
         "unsigned_1": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "hexadecimal_0": {
@@ -2307,11 +2307,11 @@
             "comment": ""
         },
         "vector_4": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "vector_5": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "address_space_0": {
@@ -6127,47 +6127,47 @@
             "comment": ""
         },
         "extended_bit_ops_extract": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "extended_bit_ops_insert": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "extended_bit_ops_reverse": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "long_math": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "long_logic": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "long_shift": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "long_compare": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "ulong_math": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "ulong_logic": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "ulong_shift": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "ulong_compare": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "int_math": {
@@ -6271,35 +6271,35 @@
             "comment": ""
         },
         "quick_long_math": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "quick_long_logic": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "quick_long_shift": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "quick_long_compare": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "quick_ulong_math": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "quick_ulong_logic": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "quick_ulong_shift": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "quick_ulong_compare": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "quick_int_math": {
@@ -6403,7 +6403,7 @@
             "comment": ""
         },
         "integer_dot_product": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         }
     },
@@ -6649,7 +6649,7 @@
             "comment": ""
         },
         "fmin": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "fmod": {
@@ -6737,19 +6737,19 @@
             "comment": ""
         },
         "log": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "log2": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "log10": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "log1p": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "logb": {
@@ -6765,7 +6765,7 @@
             "comment": ""
         },
         "minmag": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "modf": {
@@ -6777,7 +6777,7 @@
             "comment": ""
         },
         "pow": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "pown": {
@@ -6785,7 +6785,7 @@
             "comment": ""
         },
         "powr": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "remainder": {
@@ -6809,7 +6809,7 @@
             "comment": ""
         },
         "rsqrt": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "signbit": {
@@ -6829,7 +6829,7 @@
             "comment": ""
         },
         "sinpi": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "sqrt": {
@@ -6837,7 +6837,7 @@
             "comment": ""
         },
         "sqrt_cr": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "tan": {
@@ -6849,7 +6849,7 @@
             "comment": ""
         },
         "tanpi": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "trunc": {
@@ -6925,11 +6925,11 @@
             "comment": ""
         },
         "divide_cr": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "multiply": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "assignment": {
@@ -7143,11 +7143,11 @@
             "comment": ""
         },
         "pipe_readwrite_long": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "pipe_readwrite_ulong": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "pipe_readwrite_short": {
@@ -7163,7 +7163,7 @@
             "comment": ""
         },
         "pipe_readwrite_half": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "pipe_readwrite_char": {
@@ -7191,11 +7191,11 @@
             "comment": ""
         },
         "pipe_workgroup_readwrite_long": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "pipe_workgroup_readwrite_ulong": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "pipe_workgroup_readwrite_short": {
@@ -7211,7 +7211,7 @@
             "comment": ""
         },
         "pipe_workgroup_readwrite_half": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "pipe_workgroup_readwrite_char": {
@@ -7231,51 +7231,51 @@
             "comment": ""
         },
         "pipe_subgroup_readwrite_int": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "pipe_subgroup_readwrite_uint": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "pipe_subgroup_readwrite_long": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "pipe_subgroup_readwrite_ulong": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "pipe_subgroup_readwrite_short": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "pipe_subgroup_readwrite_ushort": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "pipe_subgroup_readwrite_float": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "pipe_subgroup_readwrite_half": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "pipe_subgroup_readwrite_char": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "pipe_subgroup_readwrite_uchar": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "pipe_subgroup_readwrite_double": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "pipe_subgroup_readwrite_struct": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "pipe_convenience_readwrite_int": {
@@ -7287,11 +7287,11 @@
             "comment": ""
         },
         "pipe_convenience_readwrite_long": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "pipe_convenience_readwrite_ulong": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "pipe_convenience_readwrite_short": {
@@ -7307,7 +7307,7 @@
             "comment": ""
         },
         "pipe_convenience_readwrite_half": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         },
         "pipe_convenience_readwrite_char": {
@@ -7351,7 +7351,7 @@
             "comment": ""
         },
         "pipe_subgroups_divergence": {
-            "state": "fail",
+            "state": "pass",
             "comment": ""
         }
     },
@@ -7521,15 +7521,15 @@
             "comment": ""
         },
         "work_group_suggested_local_size_1D": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "work_group_suggested_local_size_2D": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "work_group_suggested_local_size_3D": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         }
     },
@@ -7559,15 +7559,15 @@
             "comment": ""
         },
         "mem_host_read_only_image": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "mem_host_write_only_image": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "mem_host_no_access_image": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         }
     },
@@ -7651,11 +7651,11 @@
             "comment": ""
         },
         "read_array_long": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "read_array_ulong": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "read_array_short": {
@@ -7691,11 +7691,11 @@
             "comment": ""
         },
         "write_array_long": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "write_array_ulong": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "write_array_short": {
@@ -7723,27 +7723,27 @@
             "comment": ""
         },
         "read_image_float": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "read_image_char": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "read_image_uchar": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "write_image_float": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "write_image_char": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "write_image_uchar": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "copy_array": {
@@ -7755,15 +7755,15 @@
             "comment": ""
         },
         "copy_image": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "copy_array_to_image": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "execute": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         }
     },
@@ -7773,11 +7773,11 @@
             "comment": ""
         },
         "image2d_read": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "image2d_write": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "buffer_non_blocking": {
@@ -7785,11 +7785,11 @@
             "comment": ""
         },
         "image2d_read_non_blocking": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         },
         "image2d_write_non_blocking": {
-            "state": "skip",
+            "state": "pass",
             "comment": ""
         }
     }
